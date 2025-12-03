@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Гра: Хто більше</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 id="enterNameTitle">Введіть ім’я гравця</h1>
+
+<div id="startBlock">
+    <input type="text" id="nameInput" placeholder="Ваше ім’я">
+    <button id="startBtn">Почати гру</button>
+</div>
+
+<h1 id="gInfo" style="display:none;"></h1>
+
+<div class="container" id="gameBlock" style="display:none;">
+    <div class="player-box">
+        <h1 id="userName" style="display:none;">USER</h1>
+        <div class="score" id="userScore">0</div>
+        <div class="img-box">
+            <img id="userCart" src="" style="display:none;">
+        </div>
+    </div>
+
+    <div class="player-box">
+        <h1 id="botName" style="display:none;">Computer</h1>
+        <div class="score" id="compScore">0</div>
+        <div class="img-box">
+            <img id="compCart" src="" style="display:none;">
+        </div>
+    </div>
+</div>
+
+<div class="btn-panel">
+    <button id="generateBtn" style="display:none;">ГЕНЕРУВАТИ</button>
+    <button id="restartBtn" style="display:none;">RESTART</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
